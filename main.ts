@@ -60,4 +60,3 @@ const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 checkGate(PITCH);
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, 'entry.txt'), PITCH, 'utf8');
-
